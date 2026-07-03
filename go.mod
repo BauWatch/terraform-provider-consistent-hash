@@ -1,12 +1,14 @@
-module github.com/hashicorp/terraform-provider-scaffolding-framework
+module github.com/BauWatch/terraform-provider-consistent-hash
 
 go 1.25.8
 
 require (
+	github.com/buraksezer/consistent v0.10.0
 	github.com/hashicorp/terraform-plugin-framework v1.19.0
 	github.com/hashicorp/terraform-plugin-go v0.31.0
 	github.com/hashicorp/terraform-plugin-log v0.10.0
 	github.com/hashicorp/terraform-plugin-testing v1.16.0
+	github.com/hashicorp/terraform-provider-scaffolding-framework v0.0.0-20260622142707-26c84b4d6b39
 )
 
 require (
